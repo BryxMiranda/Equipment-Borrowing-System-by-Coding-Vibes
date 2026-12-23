@@ -1,0 +1,2 @@
+EQ-0001|Headphone|Computer Lab|Functional|Available|12/14/2026|-
+EQ-0002|Printer|Computer Lab|Functional|Available|12/14/2026|-
