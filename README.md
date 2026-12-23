@@ -47,4 +47,4 @@ Username and password for the program:
 
 Username: CodingVibes
 
-Password codingvibes69
+Password: codingvibes69
