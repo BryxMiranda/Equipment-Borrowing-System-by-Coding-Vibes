@@ -41,3 +41,7 @@ Installation and Execution
 Repository
 The complete project source code is available here:
 https://github.com/BryxMiranda/Equipment-Borrowing-System-by-Coding-Vibes.git
+
+Username and password for the program:
+Username: CodingVibes
+Password codingvibes69
